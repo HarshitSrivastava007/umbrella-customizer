@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Umbrella Customizer</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="theme-pink">
+    <div class="customizer">
+      <!-- Preview Area -->
+      <div class="preview-area">
+        <img id="umbrella-image" />
+        <img id="logo-preview" alt="Logo Preview" />
+
+        <div id="loader" class="loader hidden">
+          <img src="assets/loader_icon.svg" />
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="controls">
+        <h1>Custom Umbrella</h1>
+
+        <div class="color-swatches">
+          <button class="swatch pink" data-color="pink"></button>
+          <button class="swatch blue" data-color="blue"></button>
+          <button class="swatch yellow" data-color="yellow"></button>
+        </div>
+
+        <p class="instruction-one">Customize Your Umbrella</p>
+        <p class="instruction-two">Upload a logo for an instant preview.</p>
+        <p class="instruction-three">
+          .png and .jpg files only. Max file size is 5MB.
+        </p>
+
+        <button id="upload-btn" class="upload-btn">
+          <img src="assets/upload_icon.svg" id="upload-icon" alt="Upload" />
+          <span id="upload-text">Upload Logo</span>
+          <span id="remove-file" class="remove-file hidden">&times;</span>
+        </button>
+
+        <input type="file" id="logo-input" accept=".png,.jpg,.jpeg" hidden />
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
